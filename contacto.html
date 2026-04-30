@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <title>Formulario de Contacto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section>
+        <div class="circulo"></div>
+        <header>
+            <a href="index.html" class="logo">Samuel Lucas</a>
+            <ul class="navbar">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="quiensoy.html">Quien Soy</a></li>
+                <li><a href="Curriculum.pdf" target="_blank">CV</a></li>
+                <li><a href="proyectos.html">Proyectos destacados</a></li>
+            </ul>
+        </header>
+        <div class="form-container">
+            <h2>Contacta conmigo</h2>
+            <form action="#" method="POST">
+
+                <div class="campoform">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                </div>
+
+                <div class="campoform">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" placeholder="example@email.com" required>
+                </div>
+
+                <div class="campoform">
+                    <label for="telefono">Número de teléfono</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="+34 000 000 000">
+                </div>
+
+                <div class="campoform">
+                    <label for="comentario">Comentario</label>
+                    <textarea id="comentario" name="comentario" rows="4" placeholder="Comentario adicional"></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Enviar mensaje</button>
+
+            </form>
+        </div>
+        <div class="copyright">
+            <p>&copy;Web Personal creada para la materia de Lenguaje de Marcas <br> del CFGS ASIR / DAM / DAW</p>
+        </div>
+        <ul class="redesSociales">
+            <li><a href="#"><ion-icon name="mail-open-outline"></ion-icon></a></li>
+            <li><a href="#"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+            <li><a href="#"><ion-icon name="logo-github"></ion-icon></a></li>
+        </ul>
+</body>
+
+</html>
